@@ -1,0 +1,7 @@
+@include('core.facebook_open_graph')
+@include('core.twitter_open_graph')
+@include('core.facebook_pixel')
+@include('core.google_analytics')
+@include('core.google_ads')
+@include('core.traffic_conversion')
+@include('core.google_tag_manager')
